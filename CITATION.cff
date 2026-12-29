@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this Chemical Engineering software, please cite it as below."
+title: "J-02: Struvite ($\\text{MgNH}_4\\text{PO}_4 \\cdot 6\\text{H}_2\\text{O}$) Phosphorus Recovery Speciation & Crystallizer Simulator"
+authors:
+  - family-names: "Anbuselvan"
+    alias: "25ch004-Anbu"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "MIT"
+repository-code: "https://github.com/25ch004-Anbu/struvite-recovery-simulator"
